@@ -23,5 +23,5 @@ export default function StarRating({maxRating}){
                  <span style={textStyle}>S{i + 1} </span>
                 ))}
         </div>
-    </div>
+    </div> 
 }
